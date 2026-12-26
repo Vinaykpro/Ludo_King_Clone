@@ -2167,5 +2167,52 @@
             app:srcCompat="@drawable/exitnobtn" />
     </androidx.constraintlayout.widget.ConstraintLayout>
 
+<LinearLayout
+    android:id="@+id/diceSelector"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center"
+    android:elevation="20dp"
+    app:layout_constraintTop_toBottomOf="@id/relativeLayout"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent">
 
+    <Button
+        android:id="@+id/btnDice1"
+        android:layout_width="42dp"
+        android:layout_height="45dp"
+        android:text="1" />
+
+    <Button
+        android:id="@+id/btnDice2"
+        android:layout_width="42dp"
+        android:layout_height="45dp"
+        android:text="2" />
+
+    <Button
+        android:id="@+id/btnDice3"
+        android:layout_width="42dp"
+        android:layout_height="45dp"
+        android:text="3" />
+
+    <Button
+        android:id="@+id/btnDice4"
+        android:layout_width="42dp"
+        android:layout_height="45dp"
+        android:text="4" />
+
+    <Button
+        android:id="@+id/btnDice5"
+        android:layout_width="42dp"
+        android:layout_height="45dp"
+        android:text="5" />
+
+    <Button
+        android:id="@+id/btnDice6"
+        android:layout_width="42dp"
+        android:layout_height="45dp"
+        android:text="6" />
+
+</LinearLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>
